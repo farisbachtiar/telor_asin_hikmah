@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316255919431",
+    "project_id": "telor-asin-hikmah",
+    "storage_bucket": "telor-asin-hikmah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316255919431:android:d347ddffe669f3aeb08062",
+        "android_client_info": {
+          "package_name": "com.example.telor_asin_hikmah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUn85F9vl-zRFyCW5bNqvfrqcB53I6Lvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
